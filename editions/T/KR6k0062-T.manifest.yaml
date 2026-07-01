@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6k0062/T/v1
+canonical_location: https://kanripo.org/bkk/KR6k0062/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說沙彌十戒儀則經
+  identifiers:
+    krp: KR6k0062
+    cbeta: T24n1473
+    cbeta_old_id: T24n1473
+    authorityid: CA0002888
+    json_key: T1473
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T24/T24n1473.xml
+    old_id: T24n1473
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0062_000-T.yaml, hash: 'sha256:079ebc8e36c59edfa3c142c29c6905da9f83ac98e88c9a52d8fbd15ce99a7170'}
+  - {seq: 1, filename: KR6k0062_001-T.yaml, hash: 'sha256:494ae86201994491825ba254c75c67c2c7956e04f12a2fc15112abf7d9c00b0e'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6k0062_000-T.markers.yaml, hash: 'sha256:84444b1727352669ca60ad3c449819de936534a3c7ed9be6f8748e6cf6cb08b4'}
+  - {seq: 1, role: markers, filename: assets/KR6k0062_001-T.markers.yaml, hash: 'sha256:fc11970128c6dbfb232b954249f6a45a217ca8fe305deb401f0d41c23d06b436'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6k0062_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1465
+  label: 佛說沙彌十戒儀則經計七十二頌
+  type: juan
+  level: 1
+hash: sha256:53162820d5cbd3c12154dc43ad3e900adeaca155187c8abc54466acba9bb808c
