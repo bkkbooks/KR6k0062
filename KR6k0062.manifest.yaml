@@ -34,9 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0062_000.yaml, hash: 'sha256:079ebc8e36c59edfa3c142c29c6905da9f83ac98e88c9a52d8fbd15ce99a7170'}
-  - {seq: 1, filename: KR6k0062_001.yaml, hash: 'sha256:f4607cde7273a922356e3fcc37c7a129688d5dad75ae73947d85ca95be2724b1'}
+  - {seq: 1, filename: KR6k0062_001.yaml, hash: 'sha256:494ae86201994491825ba254c75c67c2c7956e04f12a2fc15112abf7d9c00b0e'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6k0062_001.markers.yaml, hash: 'sha256:54167e2d7bb61e3e8d077b5a7beb0bfada30ee4bf65cb9951f9d9fcddca8426d'}
+  - {seq: 0, role: markers, filename: assets/KR6k0062_000.markers.yaml, hash: 'sha256:71d89fa110e08cfa885c6db57e2c138222f9fe2889f765ddf1f04e3be5552b3b'}
+  - {seq: 1, role: markers, filename: assets/KR6k0062_001.markers.yaml, hash: 'sha256:ac9505ccf69235ce7e4011ccbe2f86da3cf278cdad1a2d3568bbfc32f6bc0402'}
 table_of_contents:
 - ref:
     seq: 1
@@ -48,7 +49,4 @@ table_of_contents:
   label: 佛說沙彌十戒儀則經計七十二頌
   type: juan
   level: 1
-hash: sha256:b9ebd67c49b6d815d06280325e64b4bd99b210b9e94f205647fe99ed12df52d9
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:db13aa2c7eadb14c147594e8bbaa8f9df17f0611aab6eb73a8800bfdfe92bf91
