@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6k0062/v1
 canonical_location: https://kanripo.org/bkk/KR6k0062/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說沙彌十戒儀則經
   identifiers:
@@ -34,10 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0062_000.yaml, hash: 'sha256:079ebc8e36c59edfa3c142c29c6905da9f83ac98e88c9a52d8fbd15ce99a7170'}
-  - {seq: 1, filename: KR6k0062_001.yaml, hash: 'sha256:494ae86201994491825ba254c75c67c2c7956e04f12a2fc15112abf7d9c00b0e'}
+  - {seq: 1, filename: KR6k0062_001.yaml, hash: 'sha256:e429e81afc39ebba8462c0331bffbee4b8f604dfa454aff33ddc40d9818b9c5f'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6k0062_000.markers.yaml, hash: 'sha256:71d89fa110e08cfa885c6db57e2c138222f9fe2889f765ddf1f04e3be5552b3b'}
-  - {seq: 1, role: markers, filename: assets/KR6k0062_001.markers.yaml, hash: 'sha256:ac9505ccf69235ce7e4011ccbe2f86da3cf278cdad1a2d3568bbfc32f6bc0402'}
+  - {seq: 1, role: markers, filename: assets/KR6k0062_001.markers.yaml, hash: 'sha256:5019f493ee3d8095f723a1eed8c0c41c025e6d78449dd80dab650b40b4f1396f'}
 table_of_contents:
 - ref:
     seq: 1
@@ -49,4 +49,7 @@ table_of_contents:
   label: 佛說沙彌十戒儀則經計七十二頌
   type: juan
   level: 1
-hash: sha256:db13aa2c7eadb14c147594e8bbaa8f9df17f0611aab6eb73a8800bfdfe92bf91
+hash: sha256:f307508561c1770b6d3dd359a0d807006790321f5c46b4dd012285335f9b2772
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
